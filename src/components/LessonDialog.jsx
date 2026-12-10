@@ -111,14 +111,20 @@ export default function LessonDialog({ lesson, onClose, onNavigate }) {
             </ul>
           </div>
 
-          <div className="mt-4 grid gap-4 sm:grid-cols-2">
-            <div className="rounded-xl border-l-[3px] border-l-coral border-y border-r border-y-ink/10 border-r-ink/10 bg-paper px-4 py-3.5">
-              <p className="text-[11px] font-semibold text-ink-soft">One example</p>
-              <p className="mt-1.5 text-[13px] leading-relaxed text-ink/80">{content.example}</p>
+          <div className="mt-7 border-t border-ink/15">
+            <div className="grid grid-cols-[68px_1fr] gap-3 border-b border-dashed border-ink/15 py-4 sm:grid-cols-[96px_1fr] sm:gap-5">
+              <div>
+                <span className="tabular block font-display text-[11px] font-semibold text-coral">01</span>
+                <span className="mt-0.5 block text-[12.5px] font-semibold text-ink">Example</span>
+              </div>
+              <p className="text-[13.5px] leading-relaxed text-ink/80">{content.example}</p>
             </div>
-            <div className="rounded-xl border-l-[3px] border-l-cobalt border-y border-r border-y-ink/10 border-r-ink/10 bg-paper px-4 py-3.5">
-              <p className="text-[11px] font-semibold text-ink-soft">Try this</p>
-              <p className="mt-1.5 text-[13px] leading-relaxed text-ink/80">{content.practice}</p>
+            <div className="grid grid-cols-[68px_1fr] gap-3 py-4 sm:grid-cols-[96px_1fr] sm:gap-5">
+              <div>
+                <span className="tabular block font-display text-[11px] font-semibold text-cobalt">02</span>
+                <span className="mt-0.5 block text-[12.5px] font-semibold text-ink">Try it</span>
+              </div>
+              <p className="text-[13.5px] leading-relaxed text-ink/80">{content.practice}</p>
             </div>
           </div>
 
